@@ -1,0 +1,5 @@
+{
+  "name": "Artemis Velocity Vis",
+  "description": "A real-time simulation of the Artemis II mission speed with an e-Ink aesthetic.",
+  "requestFramePermissions": []
+}
